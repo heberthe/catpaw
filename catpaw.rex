@@ -10,7 +10,7 @@
       "requiredVersion": "0.0.1",
       "version": "2.2.7",
       "author": "balge",
-      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E9%80%9A%E7%94%A8%E9%85%8D%E7%BD%AE.js?token=GHSAT0AAAAAADWSUMGMIEGEBXY3YXDIDFIY2XNJVOQ"
+      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E9%80%9A%E7%94%A8%E9%85%8D%E7%BD%AE.js"
     },
     {
       "id": "catpaw.muou",
@@ -19,7 +19,7 @@
       "requiredVersion": "0.0.1",
       "version": "2.2.7",
       "author": "VLE",
-      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E6%9C%A8%E5%81%B6.js?token=GHSAT0AAAAAADWSUMGMX245MHK62UE3VMHI2XNJXIQ"
+      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E6%9C%A8%E5%81%B6.js"
     },
     {
       "id": "catpaw.huajuan",
@@ -28,7 +28,7 @@
       "requiredVersion": "0.0.1",
       "version": "2.2.7",
       "author": "VLE",
-      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E8%8A%B1%E5%8D%B7.js?token=GHSAT0AAAAAADWSUMGN3LG5Y5BWY6LQANYO2XNJXXQ"
+      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E8%8A%B1%E5%8D%B7.js"
     },
     {
       "id": "catpaw.zhizhen",
@@ -37,7 +37,7 @@
       "requiredVersion": "0.0.1",
       "version": "2.2.7",
       "author": "VLE",
-      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E8%87%B3%E8%87%BB.js?token=GHSAT0AAAAAADWSUMGMCPTMY27MC7HUESGA2XNJX6Q"
+      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E8%87%B3%E8%87%BB.js"
     },
     {
       "id": "catpaw.woniu",
@@ -46,7 +46,7 @@
       "requiredVersion": "0.0.1",
       "version": "2.2.7",
       "author": "Operit",
-      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E8%9C%97%E7%89%9B.js?token=GHSAT0AAAAAADWSUMGMHFSM47H4KE436PBW2XNJYJQ"
+      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E8%9C%97%E7%89%9B.js"
     },
     {
       "id": "catpaw.tgsou",
@@ -55,7 +55,7 @@
       "requiredVersion": "0.0.1",
       "version": "2.2.7",
       "author": "VLE",
-      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-TG%E6%90%9C.js?token=GHSAT0AAAAAADWSUMGMELFEI5NYOELZOMY22XNJYRQ"
+      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-TG%E6%90%9C.js"
     },
     {
       "id": "catpaw.tg-channels",
@@ -64,7 +64,7 @@
       "requiredVersion": "0.0.1",
       "version": "2.2.7",
       "author": "VLE",
-      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-TG%E9%A2%91%E9%81%93.js?token=GHSAT0AAAAAADWSUMGNAFYEJFDPYFUREZX42XNJYYQ"
+      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-TG%E9%A2%91%E9%81%93.js"
     },
     {
       "id": "catpaw.wogg",
@@ -73,7 +73,7 @@
       "requiredVersion": "0.0.1",
       "version": "2.2.7",
       "author": "VLE",
-      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E7%8E%A9%E5%81%B6.js?token=GHSAT0AAAAAADWSUMGNSTI6PCBN7ODFQ5RI2XNJZBQ"
+      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E7%8E%A9%E5%81%B6.js"
     },
     {
       "id": "catpaw.labi",
@@ -82,7 +82,7 @@
       "requiredVersion": "0.0.1",
       "version": "2.2.7",
       "author": "VLE",
-      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E8%9C%A1%E7%AC%94.js?token=GHSAT0AAAAAADWSUMGMMPHANDS4MOICMAXQ2XNJZJA"
+      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E8%9C%A1%E7%AC%94.js"
     },
     {
       "id": "catpaw.shandian",
@@ -91,7 +91,7 @@
       "requiredVersion": "0.0.1",
       "version": "2.2.7",
       "author": "VLE",
-      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E9%97%AA%E7%94%B5.js?token=GHSAT0AAAAAADWSUMGN43L72YGCX7RVC2Q22XNJZQQ"
+      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E9%97%AA%E7%94%B5.js"
     },
     {
       "id": "catpaw.duoduo",
@@ -100,7 +100,7 @@
       "requiredVersion": "0.0.1",
       "version": "2.2.7",
       "author": "VLE",
-      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E5%A4%9A%E5%A4%9A.js?token=GHSAT0AAAAAADWSUMGMDJIXYWSVHZWXU7II2XNJZ6Q"
+      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E5%A4%9A%E5%A4%9A.js"
     },
     {
       "id": "catpaw.ouge",
@@ -109,7 +109,7 @@
       "requiredVersion": "0.0.1",
       "version": "2.2.7",
       "author": "VLE",
-      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E6%AC%A7%E5%93%A5.js?token=GHSAT0AAAAAADWSUMGNJYMKNNA3UD6Q2YU62XNJ2IA"
+      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E6%AC%A7%E5%93%A5.js"
     },
     {
       "id": "catpaw.huban",
@@ -118,7 +118,7 @@
       "requiredVersion": "0.0.1",
       "version": "2.2.7",
       "author": "VLE",
-      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E8%99%8E%E6%96%91.js?token=GHSAT0AAAAAADWSUMGMYRWC4NH237GTHBMW2XNJ2YA"
+      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E8%99%8E%E6%96%91.js"
     },
     {
       "id": "catpaw.xiaoban",
@@ -127,7 +127,7 @@
       "requiredVersion": "0.0.1",
       "version": "2.2.7",
       "author": "VLE",
-      "url": "http://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E5%B0%8F%E6%96%91.js?token=GHSAT0AAAAAADWSUMGMLNIV3Q2CU6LZTSFS2XNJ2PQ"
+      "url": "http://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E5%B0%8F%E6%96%91.js"
     },
     {
       "id": "forward.quanpan.rex",
@@ -136,7 +136,7 @@
       "requiredVersion": "0.0.1",
       "version": "2.2.7",
       "author": "balge",
-      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E5%85%A8%E7%9B%98%E6%90%9C%E7%B4%A2.js?token=GHSAT0AAAAAADWSUMGMDPGBHPTRLG2G6H622XNJ3AA"
+      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E5%85%A8%E7%9B%98%E6%90%9C%E7%B4%A2.js"
     },
     {
       "id": "catpaw.miniyingshi",
@@ -145,7 +145,7 @@
       "requiredVersion": "0.0.1",
       "version": "2.2.7",
       "author": "balge",
-      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E8%BF%B7%E4%BD%A0%E5%BD%B1%E8%A7%86.js?token=GHSAT0AAAAAADWSUMGNODPKLNOGXVL4YCSI2XNJ3GQ"
+      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E8%BF%B7%E4%BD%A0%E5%BD%B1%E8%A7%86.js"
     },
     {
       "id": "catpaw.seedhub",
@@ -154,7 +154,7 @@
       "requiredVersion": "0.0.1",
       "version": "2.2.7",
       "author": "balge",
-      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-SeedHub.js?token=GHSAT0AAAAAADWSUMGNYVPZF7SZAIZ2Q6CU2XNJ3OQ"
+      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-SeedHub.js"
     },
     {
       "id": "catpaw.cyndog",
@@ -163,7 +163,7 @@
       "requiredVersion": "0.0.1",
       "version": "2.2.7",
       "author": "balge",
-      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E6%AC%A1%E5%85%83%E7%8B%97.js?token=GHSAT0AAAAAADWSUMGN6FPIAIWFKDNEZXNG2XNJ32Q"
+      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E6%AC%A1%E5%85%83%E7%8B%97.js"
     },
     {
       "id": "catpaw.zhinan4k",
@@ -172,7 +172,7 @@
       "requiredVersion": "0.0.1",
       "version": "2.2.7",
       "author": "balge",
-      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E6%AC%A1%E5%85%83%E7%8B%97.js?token=GHSAT0AAAAAADWSUMGNH4WSPWNVTAHQR4SC2XNJ4BQ"
+      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/%E7%8C%AB-%E6%AC%A1%E5%85%83%E7%8B%97.js"
     }
   ]
 }
