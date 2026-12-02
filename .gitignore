@@ -1,8 +1,11 @@
-# Reference downloads are data only; keep inventory hashes in analysis/inventory.json.
-analysis/upstream/
-__pycache__/
-*.pyc
-# Locally supplied secrets and recovered private source.
-*.key
-*.key.txt
-decrypted/
+# Distribution-only repository. Local source, dist, config, tests, build tools,
+# reference captures, credentials and npm dependencies are not published.
+*
+!.gitignore
+!rex/
+!rex/**/
+!rex/*.rex
+!rex/*.md
+!rex/modules/*.js
+!rex/icons/*.png
+!rex/licenses/*.txt
