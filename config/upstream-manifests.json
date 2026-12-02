@@ -1,0 +1,3852 @@
+[
+  {
+    "id": "juwu",
+    "title": "影视 - 剧屋",
+    "url": "https://fwd.uou.qzz.io/widgets/juwu_TuT.js",
+    "sha256": "c43ad4269d2030294b7fc9af527ec812853f54c52104cf7adcbaf55c563b606d",
+    "bytes": 11834,
+    "metadata": {
+      "id": "forward.juwu.tut",
+      "title": "影视 - 剧屋",
+      "version": "1.2.2",
+      "requiredVersion": "0.0.1",
+      "description": "影视聚合 | t.me/nostremby",
+      "author": "宝宝巴士",
+      "logo": "https://fwd.uou.qzz.io/icon.png",
+      "site": "https://t.me/nostremby",
+      "detailCacheDuration": 300,
+      "modules": [
+        {
+          "id": "latest",
+          "title": "最新",
+          "functionName": "loadLatest",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "hot",
+          "title": "热门",
+          "functionName": "loadHot",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "duanju",
+          "title": "短剧",
+          "functionName": "loadDuanju",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            },
+            {
+              "name": "by",
+              "title": "排序",
+              "type": "enumeration",
+              "value": "time",
+              "enumOptions": [
+                {
+                  "title": "最新",
+                  "value": "time"
+                },
+                {
+                  "title": "最热",
+                  "value": "hits"
+                },
+                {
+                  "title": "评分",
+                  "value": "score"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "movie",
+          "title": "情色电影",
+          "functionName": "loadMovie",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            },
+            {
+              "name": "by",
+              "title": "排序",
+              "type": "enumeration",
+              "value": "time",
+              "enumOptions": [
+                {
+                  "title": "最新",
+                  "value": "time"
+                },
+                {
+                  "title": "最热",
+                  "value": "hits"
+                },
+                {
+                  "title": "评分",
+                  "value": "score"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "loadResource",
+          "title": "播放资源",
+          "functionName": "loadResource",
+          "type": "stream",
+          "cacheDuration": 0,
+          "params": []
+        }
+      ],
+      "search": {
+        "title": "搜索",
+        "functionName": "search",
+        "params": [
+          {
+            "name": "keyword",
+            "title": "关键词",
+            "type": "input"
+          },
+          {
+            "name": "page",
+            "title": "页码",
+            "type": "page"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ikanbot",
+    "title": "影视 - 爱看机器人",
+    "url": "https://fwd.uou.qzz.io/widgets/Ikanbot_TuT.js",
+    "sha256": "ebb5dc65ed79983da687edb3bad9095e8c35e662323d85a29732faf9beed913e",
+    "bytes": 15773,
+    "metadata": {
+      "id": "forward.ikanbot.tut",
+      "title": "影视 - 爱看机器人",
+      "version": "1.1.5",
+      "requiredVersion": "0.0.1",
+      "description": "影视聚合 | t.me/nostremby",
+      "author": "宝宝巴士 | t.me/nostremby",
+      "site": "https://t.me/nostremby",
+      "logo": "https://www1.ikanbot.com/favicon.ico",
+      "detailCacheDuration": 180,
+      "globalParams": [
+        {
+          "name": "imgProxy",
+          "title": "封面反代前缀",
+          "type": "input",
+          "value": "https://ik.bug.qzz.io/img?url=",
+          "description": "豆瓣图需反代。已默认 https://ik.bug.qzz.io/img?url="
+        }
+      ],
+      "modules": [
+        {
+          "id": "home",
+          "title": "首页推荐",
+          "functionName": "loadHome",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "movie",
+          "title": "电影",
+          "functionName": "loadMovie",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "tv",
+          "title": "剧集",
+          "functionName": "loadTv",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "anime",
+          "title": "动漫",
+          "functionName": "loadAnime",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "variety",
+          "title": "综艺",
+          "functionName": "loadVariety",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "loadResource",
+          "title": "播放资源",
+          "functionName": "loadResource",
+          "type": "stream",
+          "cacheDuration": 0,
+          "params": []
+        }
+      ],
+      "search": {
+        "title": "搜索",
+        "functionName": "search",
+        "params": [
+          {
+            "name": "keyword",
+            "title": "关键词",
+            "type": "input"
+          },
+          {
+            "name": "page",
+            "title": "页码",
+            "type": "page"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "guazi",
+    "title": "影视 - 瓜子",
+    "url": "https://fwd.uou.qzz.io/widgets/Guazi_TuT.js",
+    "sha256": "96a091de1017a0aba21ff97cc3a4eea73a71bee89e673105343cda181ae8e428",
+    "bytes": 34858,
+    "metadata": {
+      "id": "forward.guazi.tut",
+      "title": "影视 - 瓜子",
+      "version": "1.0.4",
+      "requiredVersion": "0.0.1",
+      "description": "分类/搜索 | t.me/nostremby",
+      "author": "宝宝巴士",
+      "site": "https://t.me/nostremby",
+      "detailCacheDuration": 300,
+      "modules": [
+        {
+          "id": "loadHome",
+          "title": "首页推荐",
+          "functionName": "loadHome",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "loadMovie",
+          "title": "电影",
+          "functionName": "loadMovie",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            },
+            {
+              "name": "year",
+              "title": "年份",
+              "type": "enumeration",
+              "value": "0",
+              "enumOptions": [
+                {
+                  "title": "全部",
+                  "value": "0"
+                },
+                {
+                  "title": "2026",
+                  "value": "2026"
+                },
+                {
+                  "title": "2025",
+                  "value": "2025"
+                },
+                {
+                  "title": "2024",
+                  "value": "2024"
+                },
+                {
+                  "title": "2023",
+                  "value": "2023"
+                },
+                {
+                  "title": "2022",
+                  "value": "2022"
+                },
+                {
+                  "title": "2021",
+                  "value": "2021"
+                },
+                {
+                  "title": "2020",
+                  "value": "2020"
+                },
+                {
+                  "title": "2019",
+                  "value": "2019"
+                },
+                {
+                  "title": "2018",
+                  "value": "2018"
+                },
+                {
+                  "title": "2017",
+                  "value": "2017"
+                },
+                {
+                  "title": "更早",
+                  "value": "2004"
+                }
+              ]
+            },
+            {
+              "name": "area",
+              "title": "地区",
+              "type": "enumeration",
+              "value": "0",
+              "enumOptions": [
+                {
+                  "title": "全部",
+                  "value": "0"
+                },
+                {
+                  "title": "大陆",
+                  "value": "大陆"
+                },
+                {
+                  "title": "香港",
+                  "value": "香港"
+                },
+                {
+                  "title": "台湾",
+                  "value": "台湾"
+                },
+                {
+                  "title": "美国",
+                  "value": "美国"
+                },
+                {
+                  "title": "韩国",
+                  "value": "韩国"
+                },
+                {
+                  "title": "日本",
+                  "value": "日本"
+                },
+                {
+                  "title": "英国",
+                  "value": "英国"
+                },
+                {
+                  "title": "法国",
+                  "value": "法国"
+                },
+                {
+                  "title": "泰国",
+                  "value": "泰国"
+                },
+                {
+                  "title": "印度",
+                  "value": "印度"
+                },
+                {
+                  "title": "其他",
+                  "value": "其他"
+                }
+              ]
+            },
+            {
+              "name": "sort",
+              "title": "排序",
+              "type": "enumeration",
+              "value": "d_id",
+              "enumOptions": [
+                {
+                  "title": "最新",
+                  "value": "d_id"
+                },
+                {
+                  "title": "最热",
+                  "value": "d_hits"
+                },
+                {
+                  "title": "推荐",
+                  "value": "d_score"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "loadTv",
+          "title": "电视剧",
+          "functionName": "loadTv",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            },
+            {
+              "name": "year",
+              "title": "年份",
+              "type": "enumeration",
+              "value": "0",
+              "enumOptions": [
+                {
+                  "title": "全部",
+                  "value": "0"
+                },
+                {
+                  "title": "2026",
+                  "value": "2026"
+                },
+                {
+                  "title": "2025",
+                  "value": "2025"
+                },
+                {
+                  "title": "2024",
+                  "value": "2024"
+                },
+                {
+                  "title": "2023",
+                  "value": "2023"
+                },
+                {
+                  "title": "2022",
+                  "value": "2022"
+                },
+                {
+                  "title": "2021",
+                  "value": "2021"
+                },
+                {
+                  "title": "2020",
+                  "value": "2020"
+                },
+                {
+                  "title": "2019",
+                  "value": "2019"
+                },
+                {
+                  "title": "2018",
+                  "value": "2018"
+                },
+                {
+                  "title": "2017",
+                  "value": "2017"
+                },
+                {
+                  "title": "更早",
+                  "value": "2004"
+                }
+              ]
+            },
+            {
+              "name": "area",
+              "title": "地区",
+              "type": "enumeration",
+              "value": "0",
+              "enumOptions": [
+                {
+                  "title": "全部",
+                  "value": "0"
+                },
+                {
+                  "title": "大陆",
+                  "value": "大陆"
+                },
+                {
+                  "title": "香港",
+                  "value": "香港"
+                },
+                {
+                  "title": "台湾",
+                  "value": "台湾"
+                },
+                {
+                  "title": "美国",
+                  "value": "美国"
+                },
+                {
+                  "title": "韩国",
+                  "value": "韩国"
+                },
+                {
+                  "title": "日本",
+                  "value": "日本"
+                },
+                {
+                  "title": "英国",
+                  "value": "英国"
+                },
+                {
+                  "title": "法国",
+                  "value": "法国"
+                },
+                {
+                  "title": "泰国",
+                  "value": "泰国"
+                },
+                {
+                  "title": "印度",
+                  "value": "印度"
+                },
+                {
+                  "title": "其他",
+                  "value": "其他"
+                }
+              ]
+            },
+            {
+              "name": "sort",
+              "title": "排序",
+              "type": "enumeration",
+              "value": "d_id",
+              "enumOptions": [
+                {
+                  "title": "最新",
+                  "value": "d_id"
+                },
+                {
+                  "title": "最热",
+                  "value": "d_hits"
+                },
+                {
+                  "title": "推荐",
+                  "value": "d_score"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "loadVariety",
+          "title": "综艺",
+          "functionName": "loadVariety",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            },
+            {
+              "name": "year",
+              "title": "年份",
+              "type": "enumeration",
+              "value": "0",
+              "enumOptions": [
+                {
+                  "title": "全部",
+                  "value": "0"
+                },
+                {
+                  "title": "2026",
+                  "value": "2026"
+                },
+                {
+                  "title": "2025",
+                  "value": "2025"
+                },
+                {
+                  "title": "2024",
+                  "value": "2024"
+                },
+                {
+                  "title": "2023",
+                  "value": "2023"
+                },
+                {
+                  "title": "2022",
+                  "value": "2022"
+                },
+                {
+                  "title": "2021",
+                  "value": "2021"
+                },
+                {
+                  "title": "2020",
+                  "value": "2020"
+                },
+                {
+                  "title": "2019",
+                  "value": "2019"
+                },
+                {
+                  "title": "2018",
+                  "value": "2018"
+                },
+                {
+                  "title": "2017",
+                  "value": "2017"
+                },
+                {
+                  "title": "更早",
+                  "value": "2004"
+                }
+              ]
+            },
+            {
+              "name": "area",
+              "title": "地区",
+              "type": "enumeration",
+              "value": "0",
+              "enumOptions": [
+                {
+                  "title": "全部",
+                  "value": "0"
+                },
+                {
+                  "title": "大陆",
+                  "value": "大陆"
+                },
+                {
+                  "title": "香港",
+                  "value": "香港"
+                },
+                {
+                  "title": "台湾",
+                  "value": "台湾"
+                },
+                {
+                  "title": "美国",
+                  "value": "美国"
+                },
+                {
+                  "title": "韩国",
+                  "value": "韩国"
+                },
+                {
+                  "title": "日本",
+                  "value": "日本"
+                },
+                {
+                  "title": "英国",
+                  "value": "英国"
+                },
+                {
+                  "title": "法国",
+                  "value": "法国"
+                },
+                {
+                  "title": "泰国",
+                  "value": "泰国"
+                },
+                {
+                  "title": "印度",
+                  "value": "印度"
+                },
+                {
+                  "title": "其他",
+                  "value": "其他"
+                }
+              ]
+            },
+            {
+              "name": "sort",
+              "title": "排序",
+              "type": "enumeration",
+              "value": "d_id",
+              "enumOptions": [
+                {
+                  "title": "最新",
+                  "value": "d_id"
+                },
+                {
+                  "title": "最热",
+                  "value": "d_hits"
+                },
+                {
+                  "title": "推荐",
+                  "value": "d_score"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "loadAnime",
+          "title": "动漫",
+          "functionName": "loadAnime",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            },
+            {
+              "name": "year",
+              "title": "年份",
+              "type": "enumeration",
+              "value": "0",
+              "enumOptions": [
+                {
+                  "title": "全部",
+                  "value": "0"
+                },
+                {
+                  "title": "2026",
+                  "value": "2026"
+                },
+                {
+                  "title": "2025",
+                  "value": "2025"
+                },
+                {
+                  "title": "2024",
+                  "value": "2024"
+                },
+                {
+                  "title": "2023",
+                  "value": "2023"
+                },
+                {
+                  "title": "2022",
+                  "value": "2022"
+                },
+                {
+                  "title": "2021",
+                  "value": "2021"
+                },
+                {
+                  "title": "2020",
+                  "value": "2020"
+                },
+                {
+                  "title": "2019",
+                  "value": "2019"
+                },
+                {
+                  "title": "2018",
+                  "value": "2018"
+                },
+                {
+                  "title": "2017",
+                  "value": "2017"
+                },
+                {
+                  "title": "更早",
+                  "value": "2004"
+                }
+              ]
+            },
+            {
+              "name": "area",
+              "title": "地区",
+              "type": "enumeration",
+              "value": "0",
+              "enumOptions": [
+                {
+                  "title": "全部",
+                  "value": "0"
+                },
+                {
+                  "title": "大陆",
+                  "value": "大陆"
+                },
+                {
+                  "title": "香港",
+                  "value": "香港"
+                },
+                {
+                  "title": "台湾",
+                  "value": "台湾"
+                },
+                {
+                  "title": "美国",
+                  "value": "美国"
+                },
+                {
+                  "title": "韩国",
+                  "value": "韩国"
+                },
+                {
+                  "title": "日本",
+                  "value": "日本"
+                },
+                {
+                  "title": "英国",
+                  "value": "英国"
+                },
+                {
+                  "title": "法国",
+                  "value": "法国"
+                },
+                {
+                  "title": "泰国",
+                  "value": "泰国"
+                },
+                {
+                  "title": "印度",
+                  "value": "印度"
+                },
+                {
+                  "title": "其他",
+                  "value": "其他"
+                }
+              ]
+            },
+            {
+              "name": "sort",
+              "title": "排序",
+              "type": "enumeration",
+              "value": "d_id",
+              "enumOptions": [
+                {
+                  "title": "最新",
+                  "value": "d_id"
+                },
+                {
+                  "title": "最热",
+                  "value": "d_hits"
+                },
+                {
+                  "title": "推荐",
+                  "value": "d_score"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "loadShort",
+          "title": "短剧",
+          "functionName": "loadShort",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            },
+            {
+              "name": "year",
+              "title": "年份",
+              "type": "enumeration",
+              "value": "0",
+              "enumOptions": [
+                {
+                  "title": "全部",
+                  "value": "0"
+                },
+                {
+                  "title": "2026",
+                  "value": "2026"
+                },
+                {
+                  "title": "2025",
+                  "value": "2025"
+                },
+                {
+                  "title": "2024",
+                  "value": "2024"
+                },
+                {
+                  "title": "2023",
+                  "value": "2023"
+                },
+                {
+                  "title": "2022",
+                  "value": "2022"
+                },
+                {
+                  "title": "2021",
+                  "value": "2021"
+                },
+                {
+                  "title": "2020",
+                  "value": "2020"
+                },
+                {
+                  "title": "2019",
+                  "value": "2019"
+                },
+                {
+                  "title": "2018",
+                  "value": "2018"
+                },
+                {
+                  "title": "2017",
+                  "value": "2017"
+                },
+                {
+                  "title": "更早",
+                  "value": "2004"
+                }
+              ]
+            },
+            {
+              "name": "area",
+              "title": "地区",
+              "type": "enumeration",
+              "value": "0",
+              "enumOptions": [
+                {
+                  "title": "全部",
+                  "value": "0"
+                },
+                {
+                  "title": "大陆",
+                  "value": "大陆"
+                },
+                {
+                  "title": "香港",
+                  "value": "香港"
+                },
+                {
+                  "title": "台湾",
+                  "value": "台湾"
+                },
+                {
+                  "title": "美国",
+                  "value": "美国"
+                },
+                {
+                  "title": "韩国",
+                  "value": "韩国"
+                },
+                {
+                  "title": "日本",
+                  "value": "日本"
+                },
+                {
+                  "title": "英国",
+                  "value": "英国"
+                },
+                {
+                  "title": "法国",
+                  "value": "法国"
+                },
+                {
+                  "title": "泰国",
+                  "value": "泰国"
+                },
+                {
+                  "title": "印度",
+                  "value": "印度"
+                },
+                {
+                  "title": "其他",
+                  "value": "其他"
+                }
+              ]
+            },
+            {
+              "name": "sort",
+              "title": "排序",
+              "type": "enumeration",
+              "value": "d_id",
+              "enumOptions": [
+                {
+                  "title": "最新",
+                  "value": "d_id"
+                },
+                {
+                  "title": "最热",
+                  "value": "d_hits"
+                },
+                {
+                  "title": "推荐",
+                  "value": "d_score"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "loadResource",
+          "title": "加载播放资源",
+          "functionName": "loadResource",
+          "type": "stream",
+          "cacheDuration": 0,
+          "params": []
+        }
+      ],
+      "search": {
+        "title": "搜索",
+        "functionName": "search",
+        "params": [
+          {
+            "name": "keyword",
+            "title": "关键词",
+            "type": "input"
+          },
+          {
+            "name": "page",
+            "title": "页码",
+            "type": "page"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "jianpian",
+    "title": "影视 - 荐片",
+    "url": "https://fwd.uou.qzz.io/widgets/Jianpian_TuT.js",
+    "sha256": "aeb062a627362251b77501ca3e1ee0576229623faba46cfff749e3dfa1daac2d",
+    "bytes": 15269,
+    "metadata": {
+      "id": "forward.jianpian.tut",
+      "title": "影视 - 荐片",
+      "version": "1.0.7",
+      "requiredVersion": "0.0.1",
+      "description": "荐片：电影/电视剧/动漫/短剧/综艺，搜索与多线路播放 | t.me/nostremby",
+      "author": "宝宝巴士",
+      "site": "https://t.me/nostremby",
+      "detailCacheDuration": 300,
+      "modules": [
+        {
+          "id": "home",
+          "title": "推荐",
+          "functionName": "loadHome",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "movie",
+          "title": "电影",
+          "functionName": "loadMovie",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "tv",
+          "title": "电视剧",
+          "functionName": "loadTv",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "anime",
+          "title": "动漫",
+          "functionName": "loadAnime",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "short",
+          "title": "短剧",
+          "functionName": "loadShort",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "variety",
+          "title": "综艺",
+          "functionName": "loadVariety",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "loadResource",
+          "title": "播放资源",
+          "functionName": "loadResource",
+          "type": "stream",
+          "cacheDuration": 0,
+          "params": []
+        }
+      ],
+      "search": {
+        "title": "搜索",
+        "functionName": "search",
+        "params": [
+          {
+            "name": "keyword",
+            "title": "关键词",
+            "type": "input"
+          },
+          {
+            "name": "page",
+            "title": "页码",
+            "type": "page"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "hanju",
+    "title": "影视 - 韩剧巴士",
+    "url": "https://fwd.uou.qzz.io/widgets/Hanju84_TuT.js",
+    "sha256": "8e4ff9be04d213a992c33b5ca83091b278d34652892cc502367088e0fbf4ad7b",
+    "bytes": 16434,
+    "metadata": {
+      "id": "forward.hanju84.tut",
+      "title": "影视 - 韩剧巴士",
+      "version": "1.1.0",
+      "requiredVersion": "0.0.1",
+      "description": "韩剧 | t.me/nostremby",
+      "author": "宝宝巴士 | t.me/nostremby",
+      "site": "https://t.me/nostremby",
+      "logo": "https://www.hanju84.cc/favicon.ico",
+      "detailCacheDuration": 180,
+      "modules": [
+        {
+          "id": "home",
+          "title": "首页推荐",
+          "functionName": "loadHome",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "hj",
+          "title": "韩剧",
+          "functionName": "loadHj",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            },
+            {
+              "name": "sub",
+              "title": "子类",
+              "type": "enumeration",
+              "value": "",
+              "enumOptions": [
+                {
+                  "title": "全部",
+                  "value": ""
+                },
+                {
+                  "title": "韩国剧",
+                  "value": "16"
+                },
+                {
+                  "title": "国产剧",
+                  "value": "12"
+                },
+                {
+                  "title": "香港剧",
+                  "value": "13"
+                },
+                {
+                  "title": "日本剧",
+                  "value": "15"
+                },
+                {
+                  "title": "欧美剧",
+                  "value": "17"
+                },
+                {
+                  "title": "泰国剧",
+                  "value": "19"
+                }
+              ]
+            },
+            {
+              "name": "by",
+              "title": "排序",
+              "type": "enumeration",
+              "value": "",
+              "enumOptions": [
+                {
+                  "title": "默认",
+                  "value": ""
+                },
+                {
+                  "title": "最近更新",
+                  "value": "time"
+                },
+                {
+                  "title": "最多播放",
+                  "value": "hits"
+                },
+                {
+                  "title": "最好评",
+                  "value": "score"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "movie",
+          "title": "韩国电影",
+          "functionName": "loadMovie",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            },
+            {
+              "name": "sub",
+              "title": "类型",
+              "type": "enumeration",
+              "value": "",
+              "enumOptions": [
+                {
+                  "title": "全部",
+                  "value": ""
+                },
+                {
+                  "title": "剧情片",
+                  "value": "10"
+                },
+                {
+                  "title": "喜剧片",
+                  "value": "6"
+                },
+                {
+                  "title": "动作片",
+                  "value": "5"
+                },
+                {
+                  "title": "爱情片",
+                  "value": "7"
+                },
+                {
+                  "title": "恐怖片",
+                  "value": "9"
+                },
+                {
+                  "title": "科幻片",
+                  "value": "8"
+                },
+                {
+                  "title": "纪录片",
+                  "value": "22"
+                },
+                {
+                  "title": "动画片",
+                  "value": "33"
+                }
+              ]
+            },
+            {
+              "name": "by",
+              "title": "排序",
+              "type": "enumeration",
+              "value": "",
+              "enumOptions": [
+                {
+                  "title": "默认",
+                  "value": ""
+                },
+                {
+                  "title": "最近更新",
+                  "value": "time"
+                },
+                {
+                  "title": "最多播放",
+                  "value": "hits"
+                },
+                {
+                  "title": "最好评",
+                  "value": "score"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zy",
+          "title": "综艺",
+          "functionName": "loadZy",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            },
+            {
+              "name": "sub",
+              "title": "子类",
+              "type": "enumeration",
+              "value": "",
+              "enumOptions": [
+                {
+                  "title": "全部",
+                  "value": ""
+                },
+                {
+                  "title": "日韩综艺",
+                  "value": "25"
+                },
+                {
+                  "title": "内地综艺",
+                  "value": "23"
+                },
+                {
+                  "title": "港台综艺",
+                  "value": "24"
+                },
+                {
+                  "title": "欧美综艺",
+                  "value": "26"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dm",
+          "title": "动漫",
+          "functionName": "loadDm",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            },
+            {
+              "name": "sub",
+              "title": "子类",
+              "type": "enumeration",
+              "value": "",
+              "enumOptions": [
+                {
+                  "title": "全部",
+                  "value": ""
+                },
+                {
+                  "title": "日韩动漫",
+                  "value": "30"
+                },
+                {
+                  "title": "国产动漫",
+                  "value": "28"
+                },
+                {
+                  "title": "欧美动漫",
+                  "value": "31"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ll",
+          "title": "理论片",
+          "functionName": "loadLl",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "dj",
+          "title": "短剧",
+          "functionName": "loadDj",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "loadResource",
+          "title": "播放资源",
+          "functionName": "loadResource",
+          "type": "stream",
+          "cacheDuration": 0,
+          "params": []
+        }
+      ],
+      "search": {
+        "title": "搜索",
+        "functionName": "search",
+        "params": [
+          {
+            "name": "keyword",
+            "title": "关键词",
+            "type": "input"
+          },
+          {
+            "name": "page",
+            "title": "页码",
+            "type": "page"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "quanpan",
+    "title": "网盘 - 全盘搜索",
+    "url": "https://fwd.uou.qzz.io/widgets/Quanpan_TuT.js",
+    "sha256": "60a83fdeec55b3e6ebfe886aa6039a1d9f3f2c644d4565e4a8bfe7af161a6b15",
+    "bytes": 433563,
+    "metadata": {
+      "id": "forward.quanpan.rex",
+      "title": "网盘 - 全盘搜索",
+      "version": "2.2.6",
+      "requiredVersion": "0.0.1",
+      "description": "全盘影视搜索，支持夸克、百度、UC、115、123、移动、天翼、迅雷网盘及外挂字幕。",
+      "author": "宝宝巴士",
+      "site": "https://quanpan.xyz",
+      "detailCacheDuration": 1800,
+      "globalParams": [
+        {
+          "name": "credentialSource",
+          "title": "网盘账号来源",
+          "type": "enumeration",
+          "value": "shared",
+          "enumOptions": [
+            {
+              "title": "共用账号",
+              "value": "shared"
+            },
+            {
+              "title": "仅本模块",
+              "value": "local"
+            }
+          ]
+        },
+        {
+          "name": "quarkCookie",
+          "title": "夸克 Cookie",
+          "type": "input",
+          "placeholders": [
+            {
+              "title": "填写夸克网页登录 Cookie；共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "baiduCookie",
+          "title": "百度 Cookie",
+          "type": "input",
+          "placeholders": [
+            {
+              "title": "填写百度网页登录 Cookie；共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "cookie115",
+          "title": "115 Cookie",
+          "type": "input",
+          "placeholders": [
+            {
+              "title": "填写 115 网页登录 Cookie；共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "guangyaAuth",
+          "title": "光鸭访问令牌",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "填写 accessToken；共用账号模式下光鸭三项全部留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下光鸭三项全部留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "guangyaRefreshToken",
+          "title": "光鸭刷新令牌",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "填写 refreshToken，用于自动续期；可留空；共用账号模式下光鸭三项全部留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下光鸭三项全部留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "guangyaDeviceId",
+          "title": "光鸭设备号",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "填写 deviceId；留空使用默认设备号；共用账号模式下光鸭三项全部留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下光鸭三项全部留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "tianyiCookie",
+          "title": "天翼 Cookie",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "含 JSESSIONID、COOKIE_LOGIN_USER 的 Cookie；共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "xunleiAuth",
+          "title": "迅雷访问令牌",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "填写 access_token 或 Authorization；自动识别 Web/App；共用账号模式下迅雷三项全部留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下迅雷三项全部留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "xunleiRefreshToken",
+          "title": "迅雷刷新令牌",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "填写 refresh_token，用于自动续期；可留空；共用账号模式下迅雷三项全部留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下迅雷三项全部留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "xunleiDeviceId",
+          "title": "迅雷设备号",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "填写 device_id；留空优先从令牌读取，否则使用默认设备号；共用账号模式下迅雷三项全部留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下迅雷三项全部留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "site",
+          "title": "站点地址（留空使用全盘搜索）",
+          "type": "input",
+          "value": "https://quanpan.xyz"
+        },
+        {
+          "name": "multiSource",
+          "title": "聚合搜索",
+          "type": "enumeration",
+          "value": "enabled",
+          "enumOptions": [
+            {
+              "title": "启用",
+              "value": "enabled"
+            },
+            {
+              "title": "禁用",
+              "value": "disabled"
+            }
+          ]
+        },
+        {
+          "name": "subtitles",
+          "title": "同版本外挂字幕",
+          "type": "enumeration",
+          "value": "auto",
+          "enumOptions": [
+            {
+              "title": "自动（最多 3 条）",
+              "value": "auto"
+            },
+            {
+              "title": "关闭",
+              "value": "off"
+            }
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "id": "searchResources",
+          "title": "搜索网盘资源（单页）",
+          "functionName": "search",
+          "cacheDuration": 0,
+          "params": [
+            {
+              "name": "keyword",
+              "title": "关键词",
+              "type": "input"
+            }
+          ]
+        },
+        {
+          "id": "refreshCatalog",
+          "title": "刷新网盘目录缓存",
+          "functionName": "clearRexCatalogCache",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "loadResource",
+          "title": "加载资源",
+          "functionName": "loadResource",
+          "type": "stream",
+          "cacheDuration": 0,
+          "params": []
+        }
+      ],
+      "search": {
+        "title": "全盘搜索",
+        "functionName": "search",
+        "params": [
+          {
+            "name": "keyword",
+            "title": "关键词",
+            "type": "input"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "pansou",
+    "title": "网盘 - 盘搜",
+    "url": "https://fwd.uou.qzz.io/widgets/PanSou_TuT.js",
+    "sha256": "4f9f73c259560ee469fec77342b3e44458b257fc9954c58c53b6414684bf78c4",
+    "bytes": 469457,
+    "metadata": {
+      "id": "forward.pansou.tut",
+      "title": "网盘 - 盘搜",
+      "version": "2.0.5",
+      "requiredVersion": "0.0.1",
+      "description": "盘搜多网盘资源搜索 | t.me/nostremby",
+      "author": "宝宝巴士",
+      "site": "https://bus.wulii.eu.cc",
+      "detailCacheDuration": 1800,
+      "globalParams": [
+        {
+          "name": "credentialSource",
+          "title": "网盘账号来源",
+          "type": "enumeration",
+          "value": "shared",
+          "enumOptions": [
+            {
+              "title": "共用账号",
+              "value": "shared"
+            },
+            {
+              "title": "仅本模块",
+              "value": "local"
+            }
+          ]
+        },
+        {
+          "name": "quarkCookie",
+          "title": "夸克 Cookie",
+          "type": "input",
+          "placeholders": [
+            {
+              "title": "填写夸克网页登录 Cookie；留空使用通用配置",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "baiduCookie",
+          "title": "百度 Cookie",
+          "type": "input",
+          "placeholders": [
+            {
+              "title": "填写百度网页登录 Cookie；留空使用通用配置",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "cookie115",
+          "title": "115 Cookie",
+          "type": "input",
+          "placeholders": [
+            {
+              "title": "填写 115 网页登录 Cookie；留空使用通用配置",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "guangyaAuth",
+          "title": "光鸭 accessToken",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "填写 accessToken；留空使用通用配置",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "tianyiCookie",
+          "title": "天翼 Cookie",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "含 JSESSIONID、COOKIE_LOGIN_USER 的 Cookie；留空使用通用配置",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "xunleiAuth",
+          "title": "迅雷 Cookie",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "含 sessionid 的网页登录 Cookie；留空使用通用配置",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "site",
+          "title": "盘搜站点",
+          "type": "input",
+          "value": "https://bus.wulii.eu.cc"
+        },
+        {
+          "name": "multiSource",
+          "title": "聚合搜索",
+          "type": "enumeration",
+          "value": "enabled",
+          "enumOptions": [
+            {
+              "title": "启用",
+              "value": "enabled"
+            },
+            {
+              "title": "禁用",
+              "value": "disabled"
+            }
+          ]
+        },
+        {
+          "name": "subtitles",
+          "title": "同版本外挂字幕",
+          "type": "enumeration",
+          "value": "auto",
+          "enumOptions": [
+            {
+              "title": "自动（最多 3 条）",
+              "value": "auto"
+            },
+            {
+              "title": "关闭",
+              "value": "off"
+            }
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "id": "searchResources",
+          "title": "搜索网盘资源",
+          "functionName": "search",
+          "cacheDuration": 0,
+          "params": [
+            {
+              "name": "keyword",
+              "title": "关键词",
+              "type": "input"
+            }
+          ]
+        },
+        {
+          "id": "refreshCatalog",
+          "title": "刷新目录缓存",
+          "functionName": "clearRexCatalogCache",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "loadResource",
+          "title": "加载资源",
+          "functionName": "loadResource",
+          "type": "stream",
+          "cacheDuration": 0,
+          "params": []
+        }
+      ],
+      "search": {
+        "title": "全盘搜索",
+        "functionName": "search",
+        "params": [
+          {
+            "name": "keyword",
+            "title": "关键词",
+            "type": "input"
+          },
+          {
+            "name": "page",
+            "title": "页码",
+            "type": "page"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "muou",
+    "title": "网盘 - 木偶",
+    "url": "https://fwd.uou.qzz.io/widgets/Muou_CatPaw_TuT.js",
+    "sha256": "54cbdd2cf08cb40b72bec5542c7d463667bd4ae4e87139dc1db6bfc1c9c262e1",
+    "bytes": 590799,
+    "metadata": {
+      "iconurl": "https://file.20110827.xyz/api/public/dl/b2yCxoSa/modules/catpaw/muou.png?inline=true&v=a2f18b087a6383b2",
+      "id": "catpaw.muou",
+      "title": "网盘 · 木偶",
+      "version": "2.2.11",
+      "requiredVersion": "0.0.1",
+      "description": "影视搜索与网盘播放，支持多版本、媒体标签和外挂字幕。",
+      "author": "VLE",
+      "site": "https://pan-site-monitor.douer.me/",
+      "detailCacheDuration": 1800,
+      "globalParams": [
+        {
+          "name": "credentialSource",
+          "title": "网盘账号来源",
+          "type": "enumeration",
+          "value": "shared",
+          "enumOptions": [
+            {
+              "title": "共用账号",
+              "value": "shared"
+            },
+            {
+              "title": "仅本模块",
+              "value": "local"
+            }
+          ]
+        },
+        {
+          "name": "quarkCookie",
+          "title": "夸克 Cookie",
+          "type": "input",
+          "placeholders": [
+            {
+              "title": "填写夸克网页登录 Cookie；共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "baiduCookie",
+          "title": "百度 Cookie",
+          "type": "input",
+          "placeholders": [
+            {
+              "title": "填写百度网页登录 Cookie；共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "cookie115",
+          "title": "115 Cookie",
+          "type": "input",
+          "placeholders": [
+            {
+              "title": "填写 115 网页登录 Cookie；共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "site",
+          "title": "手动域名（留空自动获取）",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "留空从域名监测站获取；填写后优先使用",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "multiSource",
+          "title": "是否启用聚合搜索",
+          "type": "enumeration",
+          "value": "enabled",
+          "enumOptions": [
+            {
+              "title": "启用",
+              "value": "enabled"
+            },
+            {
+              "title": "禁用",
+              "value": "disabled"
+            }
+          ]
+        },
+        {
+          "name": "subtitles",
+          "title": "同版本外挂字幕",
+          "type": "enumeration",
+          "value": "auto",
+          "enumOptions": [
+            {
+              "title": "自动（最多 3 条）",
+              "value": "auto"
+            },
+            {
+              "title": "关闭",
+              "value": "off"
+            }
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "id": "movies",
+          "title": "电影",
+          "functionName": "loadCategory",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "categoryId",
+              "title": "分类",
+              "type": "constant",
+              "value": "1"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "tv",
+          "title": "剧集",
+          "functionName": "loadCategory",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "categoryId",
+              "title": "分类",
+              "type": "constant",
+              "value": "2"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "anime",
+          "title": "动漫",
+          "functionName": "loadCategory",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "categoryId",
+              "title": "分类",
+              "type": "constant",
+              "value": "3"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "variety",
+          "title": "综艺",
+          "functionName": "loadCategory",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "categoryId",
+              "title": "分类",
+              "type": "constant",
+              "value": "29"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "documentary",
+          "title": "纪录片",
+          "functionName": "loadCategory",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "categoryId",
+              "title": "分类",
+              "type": "constant",
+              "value": "4"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "currentDomain",
+          "title": "当前域名",
+          "functionName": "panDomainStatus",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "refreshCatalog",
+          "title": "刷新网盘目录缓存",
+          "functionName": "clearRexCatalogCache",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "loadResource",
+          "title": "加载资源",
+          "functionName": "loadResource",
+          "type": "stream",
+          "cacheDuration": 0,
+          "params": []
+        }
+      ],
+      "search": {
+        "title": "搜索",
+        "functionName": "search",
+        "params": [
+          {
+            "name": "keyword",
+            "title": "关键词",
+            "type": "input"
+          },
+          {
+            "name": "page",
+            "title": "页码",
+            "type": "page"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "wogg",
+    "title": "网盘 - 玩偶",
+    "url": "https://fwd.uou.qzz.io/widgets/Wogg_TuT.js",
+    "sha256": "2b9f324f3f021ddd6ff23ce6f8df1fc71aa1e0686878b8cc3d5adcecc89885a1",
+    "bytes": 594822,
+    "metadata": {
+      "iconurl": "https://file.20110827.xyz/api/public/dl/b2yCxoSa/modules/catpaw/wogg.png?inline=true&v=e232cc5cf1717611",
+      "id": "catpaw.wogg",
+      "title": "网盘 · 玩偶",
+      "version": "2.2.11",
+      "requiredVersion": "0.0.1",
+      "description": "影视搜索与网盘播放，支持多版本、媒体标签和外挂字幕。",
+      "author": "VLE",
+      "site": "https://pan-site-monitor.douer.me/",
+      "detailCacheDuration": 1800,
+      "globalParams": [
+        {
+          "name": "credentialSource",
+          "title": "网盘账号来源",
+          "type": "enumeration",
+          "value": "shared",
+          "enumOptions": [
+            {
+              "title": "共用账号",
+              "value": "shared"
+            },
+            {
+              "title": "仅本模块",
+              "value": "local"
+            }
+          ]
+        },
+        {
+          "name": "quarkCookie",
+          "title": "夸克 Cookie",
+          "type": "input",
+          "placeholders": [
+            {
+              "title": "填写夸克网页登录 Cookie；共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "baiduCookie",
+          "title": "百度 Cookie",
+          "type": "input",
+          "placeholders": [
+            {
+              "title": "填写百度网页登录 Cookie；共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "cookie115",
+          "title": "115 Cookie",
+          "type": "input",
+          "placeholders": [
+            {
+              "title": "填写 115 网页登录 Cookie；共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "site",
+          "title": "手动域名（留空自动获取）",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "留空从域名监测站获取；填写后优先使用",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "multiSource",
+          "title": "是否启用聚合搜索",
+          "type": "enumeration",
+          "value": "enabled",
+          "enumOptions": [
+            {
+              "title": "启用",
+              "value": "enabled"
+            },
+            {
+              "title": "禁用",
+              "value": "disabled"
+            }
+          ]
+        },
+        {
+          "name": "subtitles",
+          "title": "同版本外挂字幕",
+          "type": "enumeration",
+          "value": "auto",
+          "enumOptions": [
+            {
+              "title": "自动（最多 3 条）",
+              "value": "auto"
+            },
+            {
+              "title": "关闭",
+              "value": "off"
+            }
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "id": "category1",
+          "title": "电影",
+          "functionName": "loadCategory",
+          "cacheDuration": 120,
+          "params": [
+            {
+              "name": "categoryId",
+              "title": "分类",
+              "type": "constant",
+              "value": "1"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "category2",
+          "title": "剧集",
+          "functionName": "loadCategory",
+          "cacheDuration": 120,
+          "params": [
+            {
+              "name": "categoryId",
+              "title": "分类",
+              "type": "constant",
+              "value": "2"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "category3",
+          "title": "动漫",
+          "functionName": "loadCategory",
+          "cacheDuration": 120,
+          "params": [
+            {
+              "name": "categoryId",
+              "title": "分类",
+              "type": "constant",
+              "value": "3"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "category4",
+          "title": "综艺",
+          "functionName": "loadCategory",
+          "cacheDuration": 120,
+          "params": [
+            {
+              "name": "categoryId",
+              "title": "分类",
+              "type": "constant",
+              "value": "4"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "category5",
+          "title": "短剧",
+          "functionName": "loadCategory",
+          "cacheDuration": 120,
+          "params": [
+            {
+              "name": "categoryId",
+              "title": "分类",
+              "type": "constant",
+              "value": "5"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "currentDomain",
+          "title": "当前域名",
+          "functionName": "panDomainStatus",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "refreshCatalog",
+          "title": "刷新网盘目录缓存",
+          "functionName": "clearHuajuanCache",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "loadResource",
+          "title": "加载资源",
+          "functionName": "loadResource",
+          "type": "stream",
+          "cacheDuration": 0,
+          "params": []
+        }
+      ],
+      "search": {
+        "title": "搜索",
+        "functionName": "search",
+        "params": [
+          {
+            "name": "keyword",
+            "title": "关键词",
+            "type": "input"
+          },
+          {
+            "name": "page",
+            "title": "页码",
+            "type": "page"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "accounts",
+    "title": "网盘 - 通用配置",
+    "url": "https://fwd.uou.qzz.io/widgets/DriveAccounts_TuT.js",
+    "sha256": "88c98d40545cb55180f25d1a220214ff0376aecd9e9aba4c4692d55aa3c02e53",
+    "bytes": 172131,
+    "metadata": {
+      "iconurl": "https://file.20110827.xyz/api/public/dl/b2yCxoSa/modules/catpaw/drive-accounts.png?inline=true&v=01a8704d6b64c001",
+      "id": "catpaw.drive.accounts",
+      "title": "网盘 · 通用配置",
+      "version": "2.2.11",
+      "requiredVersion": "0.0.1",
+      "author": "balge",
+      "detailCacheDuration": 1800,
+      "description": "共享网盘配置。光鸭、移动、天翼、迅雷用于全盘搜索和 TG，默认关闭。搜索“保存账号”生效。",
+      "globalParams": [
+        {
+          "name": "driveQuarkEnabled",
+          "title": "夸克网盘",
+          "type": "enumeration",
+          "value": "enabled",
+          "enumOptions": [
+            {
+              "title": "启用",
+              "value": "enabled"
+            },
+            {
+              "title": "禁用",
+              "value": "disabled"
+            }
+          ]
+        },
+        {
+          "name": "quarkCookie",
+          "title": "夸克 Cookie",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "填写夸克网页登录 Cookie",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "quarkQuality",
+          "title": "夸克画质",
+          "type": "enumeration",
+          "value": "auto",
+          "enumOptions": [
+            {
+              "title": "自动（优先原画）",
+              "value": "auto"
+            },
+            {
+              "title": "原画",
+              "value": "origin"
+            },
+            {
+              "title": "转码（夸克）",
+              "value": "transcode"
+            }
+          ]
+        },
+        {
+          "name": "driveBaiduEnabled",
+          "title": "百度网盘",
+          "type": "enumeration",
+          "value": "enabled",
+          "enumOptions": [
+            {
+              "title": "启用",
+              "value": "enabled"
+            },
+            {
+              "title": "禁用",
+              "value": "disabled"
+            }
+          ]
+        },
+        {
+          "name": "baiduCookie",
+          "title": "百度 Cookie",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "填写百度网页登录 Cookie",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "drive115Enabled",
+          "title": "115网盘",
+          "type": "enumeration",
+          "value": "enabled",
+          "enumOptions": [
+            {
+              "title": "启用",
+              "value": "enabled"
+            },
+            {
+              "title": "禁用",
+              "value": "disabled"
+            }
+          ]
+        },
+        {
+          "name": "cookie115",
+          "title": "115 Cookie",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "填写 115 网页登录 Cookie",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "driveGuangyaEnabled",
+          "title": "光鸭",
+          "type": "enumeration",
+          "value": "disabled",
+          "enumOptions": [
+            {
+              "title": "启用",
+              "value": "enabled"
+            },
+            {
+              "title": "禁用",
+              "value": "disabled"
+            }
+          ]
+        },
+        {
+          "name": "guangyaRefreshToken",
+          "title": "光鸭刷新令牌",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "填写光鸭 refreshToken，模块自动获取访问令牌并续期",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "driveTianyiEnabled",
+          "title": "天翼云盘",
+          "type": "enumeration",
+          "value": "disabled",
+          "enumOptions": [
+            {
+              "title": "启用",
+              "value": "enabled"
+            },
+            {
+              "title": "禁用",
+              "value": "disabled"
+            }
+          ]
+        },
+        {
+          "name": "tianyiCookie",
+          "title": "天翼 Cookie",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "含 JSESSIONID、COOKIE_LOGIN_USER 的 Cookie",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "driveXunleiEnabled",
+          "title": "迅雷",
+          "type": "enumeration",
+          "value": "disabled",
+          "enumOptions": [
+            {
+              "title": "启用",
+              "value": "enabled"
+            },
+            {
+              "title": "禁用",
+              "value": "disabled"
+            }
+          ]
+        },
+        {
+          "name": "xunleiAuth",
+          "title": "迅雷访问令牌",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "填写 access_token 或 Authorization；自动识别 Web/App",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "xunleiRefreshToken",
+          "title": "迅雷刷新令牌",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "填写 refresh_token，用于自动续期；可留空",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "xunleiDeviceId",
+          "title": "迅雷设备号",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "填写 device_id；留空优先从令牌读取，否则使用默认设备号",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "driveUcEnabled",
+          "title": "UC网盘（免登录）",
+          "type": "enumeration",
+          "value": "enabled",
+          "enumOptions": [
+            {
+              "title": "启用",
+              "value": "enabled"
+            },
+            {
+              "title": "禁用",
+              "value": "disabled"
+            }
+          ]
+        },
+        {
+          "name": "drive123Enabled",
+          "title": "123网盘（需登录）",
+          "type": "enumeration",
+          "value": "enabled",
+          "enumOptions": [
+            {
+              "title": "启用",
+              "value": "enabled"
+            },
+            {
+              "title": "禁用",
+              "value": "disabled"
+            }
+          ]
+        },
+        {
+          "name": "pan123Account",
+          "title": "123 账号",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "填写 123 登录手机号或账号",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "pan123Password",
+          "title": "123 密码",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "填写 123 登录密码",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "pan123Auth",
+          "title": "123 访问令牌",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "可选，填写 Bearer token 或登录凭据 JSON",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "driveYidongEnabled",
+          "title": "移动网盘（免登录）",
+          "type": "enumeration",
+          "value": "disabled",
+          "enumOptions": [
+            {
+              "title": "启用",
+              "value": "enabled"
+            },
+            {
+              "title": "禁用",
+              "value": "disabled"
+            }
+          ]
+        },
+        {
+          "name": "maxShareCandidates",
+          "title": "搜索档位",
+          "type": "enumeration",
+          "value": "2",
+          "enumOptions": [
+            {
+              "title": "均衡（默认）",
+              "value": "2"
+            },
+            {
+              "title": "极速",
+              "value": "1"
+            },
+            {
+              "title": "优选",
+              "value": "3"
+            },
+            {
+              "title": "全面",
+              "value": "5"
+            }
+          ],
+          "description": "每模块最多返回极速 1 份、均衡 2 份、优选 3 份、全面 5 份；候选基础预算为 3、4、6、8，按实际网盘动态分配，每盘至少一个候选并发竞速。"
+        },
+        {
+          "name": "candidateFailureFallback",
+          "title": "提取失败候补",
+          "type": "enumeration",
+          "value": "enabled",
+          "enumOptions": [
+            {
+              "title": "开启（默认）",
+              "value": "enabled"
+            },
+            {
+              "title": "关闭",
+              "value": "disabled"
+            }
+          ],
+          "description": "某个网盘提取无结果时立即候补 1 次，不等待其他网盘；候补成功计入模块总名额。"
+        },
+        {
+          "name": "indexTimeoutSeconds",
+          "title": "资源匹配超时（秒）",
+          "type": "input",
+          "value": "10",
+          "placeholders": [
+            {
+              "title": "5～30 秒，默认 10",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "resourceCategory",
+          "title": "画质分类（仅展示）",
+          "type": "enumeration",
+          "value": "",
+          "enumOptions": [
+            {
+              "title": "8K",
+              "value": "8k"
+            },
+            {
+              "title": "4K",
+              "value": "4k"
+            },
+            {
+              "title": "1080P",
+              "value": "1080p"
+            },
+            {
+              "title": "其他",
+              "value": "other"
+            },
+            {
+              "title": "空（按真实分辨率）",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "search": {
+        "title": "通用配置",
+        "functionName": "accountStatus",
+        "params": [
+          {
+            "name": "keyword",
+            "title": "输入“保存账号”保存；其他输入查看状态",
+            "type": "input",
+            "value": ""
+          }
+        ]
+      },
+      "modules": [
+        {
+          "id": "saveAccounts",
+          "title": "保存／更新共享配置",
+          "functionName": "saveAccounts",
+          "type": "list",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "clearTransferData",
+          "title": "清除转存数据（含对应回收站）",
+          "functionName": "clearTransferData",
+          "type": "list",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "accountStatus",
+          "title": "账号配置状态",
+          "functionName": "accountStatus",
+          "type": "list",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "testDriveConnectionQuark",
+          "title": "夸克网盘账号连接测试",
+          "functionName": "testDriveConnectionQuark",
+          "type": "list",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "testDriveConnectionBaidu",
+          "title": "百度网盘账号连接测试",
+          "functionName": "testDriveConnectionBaidu",
+          "type": "list",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "testDriveConnection115",
+          "title": "115网盘账号连接测试",
+          "functionName": "testDriveConnection115",
+          "type": "list",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "testDriveConnectionGuangya",
+          "title": "光鸭网盘账号连接测试",
+          "functionName": "testDriveConnectionGuangya",
+          "type": "list",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "testDriveConnectionTianyi",
+          "title": "天翼网盘账号连接测试",
+          "functionName": "testDriveConnectionTianyi",
+          "type": "list",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "testDriveConnectionXunlei",
+          "title": "迅雷网盘账号连接测试",
+          "functionName": "testDriveConnectionXunlei",
+          "type": "list",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "testDriveConnectionUc",
+          "title": "UC网盘免登录连接检测",
+          "functionName": "testDriveConnectionUc",
+          "type": "list",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "testDriveConnection123",
+          "title": "123网盘账号连接测试",
+          "functionName": "testDriveConnection123",
+          "type": "list",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "testDriveConnectionYidong",
+          "title": "移动网盘免登录连接检测",
+          "functionName": "testDriveConnectionYidong",
+          "type": "list",
+          "cacheDuration": 0,
+          "params": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "huajuan",
+    "title": "网盘 - 花卷",
+    "url": "https://fwd.uou.qzz.io/widgets/Huajuan_TuT.js",
+    "sha256": "cafb343f315db3295a61288942adeda50291eaeba74330dfe1efd4804df68840",
+    "bytes": 594226,
+    "metadata": {
+      "iconurl": "https://file.20110827.xyz/api/public/dl/b2yCxoSa/modules/catpaw/huajuan.png?inline=true&v=c5183d962c0153ff",
+      "id": "catpaw.huajuan",
+      "title": "网盘 · 花卷",
+      "version": "2.2.11",
+      "requiredVersion": "0.0.1",
+      "description": "影视搜索与网盘播放，支持多版本、媒体标签和外挂字幕。",
+      "author": "VLE",
+      "site": "https://www.hjzhencai.top",
+      "detailCacheDuration": 1800,
+      "globalParams": [
+        {
+          "name": "credentialSource",
+          "title": "网盘账号来源",
+          "type": "enumeration",
+          "value": "shared",
+          "enumOptions": [
+            {
+              "title": "共用账号",
+              "value": "shared"
+            },
+            {
+              "title": "仅本模块",
+              "value": "local"
+            }
+          ]
+        },
+        {
+          "name": "quarkCookie",
+          "title": "夸克 Cookie",
+          "type": "input",
+          "placeholders": [
+            {
+              "title": "填写夸克网页登录 Cookie；共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "baiduCookie",
+          "title": "百度 Cookie",
+          "type": "input",
+          "placeholders": [
+            {
+              "title": "填写百度网页登录 Cookie；共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "cookie115",
+          "title": "115 Cookie",
+          "type": "input",
+          "placeholders": [
+            {
+              "title": "填写 115 网页登录 Cookie；共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "guangyaRefreshToken",
+          "title": "光鸭刷新令牌",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "填写光鸭 refreshToken，模块自动获取访问令牌并续期；留空使用通用光鸭配置；共用账号模式下光鸭三项全部留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下光鸭三项全部留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "tianyiCookie",
+          "title": "天翼 Cookie",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "含 JSESSIONID、COOKIE_LOGIN_USER 的 Cookie；共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "site",
+          "title": "花卷站点",
+          "type": "input",
+          "value": "https://www.hjzhencai.top"
+        },
+        {
+          "name": "multiSource",
+          "title": "是否启用聚合搜索",
+          "type": "enumeration",
+          "value": "enabled",
+          "enumOptions": [
+            {
+              "title": "启用",
+              "value": "enabled"
+            },
+            {
+              "title": "禁用",
+              "value": "disabled"
+            }
+          ]
+        },
+        {
+          "name": "subtitles",
+          "title": "同版本外挂字幕",
+          "type": "enumeration",
+          "value": "auto",
+          "enumOptions": [
+            {
+              "title": "自动（最多 3 条）",
+              "value": "auto"
+            },
+            {
+              "title": "关闭",
+              "value": "off"
+            }
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "id": "category22",
+          "title": "高帧",
+          "functionName": "loadCategory",
+          "cacheDuration": 120,
+          "params": [
+            {
+              "name": "categoryId",
+              "title": "分类",
+              "type": "constant",
+              "value": "22"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "category1",
+          "title": "电影",
+          "functionName": "loadCategory",
+          "cacheDuration": 120,
+          "params": [
+            {
+              "name": "categoryId",
+              "title": "分类",
+              "type": "constant",
+              "value": "1"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "category2",
+          "title": "剧集",
+          "functionName": "loadCategory",
+          "cacheDuration": 120,
+          "params": [
+            {
+              "name": "categoryId",
+              "title": "分类",
+              "type": "constant",
+              "value": "2"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "category3",
+          "title": "动漫",
+          "functionName": "loadCategory",
+          "cacheDuration": 120,
+          "params": [
+            {
+              "name": "categoryId",
+              "title": "分类",
+              "type": "constant",
+              "value": "3"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "category23",
+          "title": "AI短剧",
+          "functionName": "loadCategory",
+          "cacheDuration": 120,
+          "params": [
+            {
+              "name": "categoryId",
+              "title": "分类",
+              "type": "constant",
+              "value": "23"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "category21",
+          "title": "综艺",
+          "functionName": "loadCategory",
+          "cacheDuration": 120,
+          "params": [
+            {
+              "name": "categoryId",
+              "title": "分类",
+              "type": "constant",
+              "value": "21"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "refreshCatalog",
+          "title": "刷新网盘目录缓存",
+          "functionName": "clearHuajuanCache",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "loadResource",
+          "title": "加载资源",
+          "functionName": "loadResource",
+          "type": "stream",
+          "cacheDuration": 0,
+          "params": []
+        }
+      ],
+      "search": {
+        "title": "搜索",
+        "functionName": "search",
+        "params": [
+          {
+            "name": "keyword",
+            "title": "关键词",
+            "type": "input"
+          },
+          {
+            "name": "page",
+            "title": "页码",
+            "type": "page"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "tg",
+    "title": "网盘 - TG频道",
+    "url": "https://fwd.uou.qzz.io/widgets/TGChannels_TuT.js",
+    "sha256": "9fb19557db2a94fb68b201b3e1ac8d22f158acf3f548a015200f97bcfe5d59b9",
+    "bytes": 623414,
+    "metadata": {
+      "iconurl": "https://file.20110827.xyz/api/public/dl/b2yCxoSa/modules/catpaw/tg-channels.png?inline=true&v=fcd384054cf6f7e7",
+      "id": "catpaw.tg-channels",
+      "title": "网盘 · TG 频道",
+      "version": "2.2.12",
+      "requiredVersion": "0.0.1",
+      "description": "提取 Telegram 频道影视资源，支持网盘播放。",
+      "author": "VLE",
+      "site": "https://t.me",
+      "detailCacheDuration": 1800,
+      "globalParams": [
+        {
+          "name": "credentialSource",
+          "title": "网盘账号来源",
+          "type": "enumeration",
+          "value": "shared",
+          "enumOptions": [
+            {
+              "title": "共用账号",
+              "value": "shared"
+            },
+            {
+              "title": "仅本模块",
+              "value": "local"
+            }
+          ]
+        },
+        {
+          "name": "quarkCookie",
+          "title": "夸克 Cookie",
+          "type": "input",
+          "placeholders": [
+            {
+              "title": "填写夸克网页登录 Cookie；共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "baiduCookie",
+          "title": "百度 Cookie",
+          "type": "input",
+          "placeholders": [
+            {
+              "title": "填写百度网页登录 Cookie；共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "cookie115",
+          "title": "115 Cookie",
+          "type": "input",
+          "placeholders": [
+            {
+              "title": "填写 115 网页登录 Cookie；共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "channels",
+          "title": "TG 频道用户名（逗号分隔）",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "多个频道用逗号分隔，支持 @频道名、链接、频道名|显示名",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "resultCount",
+          "title": "每个频道搜索结果数",
+          "type": "enumeration",
+          "value": "global",
+          "enumOptions": [
+            {
+              "title": "复用全局档位",
+              "value": "global"
+            },
+            {
+              "title": "1 条",
+              "value": "1"
+            },
+            {
+              "title": "2 条",
+              "value": "2"
+            },
+            {
+              "title": "3 条",
+              "value": "3"
+            },
+            {
+              "title": "4 条",
+              "value": "4"
+            },
+            {
+              "title": "5 条",
+              "value": "5"
+            }
+          ]
+        },
+        {
+          "name": "multiSource",
+          "title": "聚合搜索",
+          "type": "enumeration",
+          "value": "enabled",
+          "enumOptions": [
+            {
+              "title": "启用",
+              "value": "enabled"
+            },
+            {
+              "title": "禁用",
+              "value": "disabled"
+            }
+          ]
+        },
+        {
+          "name": "site",
+          "title": "TG 网页域名",
+          "type": "input",
+          "value": "https://t.me"
+        },
+        {
+          "name": "subtitles",
+          "title": "同版本外挂字幕",
+          "type": "enumeration",
+          "value": "auto",
+          "enumOptions": [
+            {
+              "title": "自动（最多 3 条）",
+              "value": "auto"
+            },
+            {
+              "title": "关闭",
+              "value": "off"
+            }
+          ]
+        },
+        {
+          "name": "pan123Account",
+          "title": "123 账号（需会员）",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "填写 123 登录手机号或账号；共用账号模式下123 账号和密码均留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下123 账号和密码均留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "pan123Password",
+          "title": "123 密码",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "填写 123 登录密码；共用账号模式下123 账号和密码均留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下123 账号和密码均留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "guangyaRefreshToken",
+          "title": "光鸭刷新令牌（需会员）",
+          "type": "input",
+          "value": "",
+          "placeholders": [
+            {
+              "title": "填写光鸭 refreshToken，模块自动获取访问令牌并续期；共用账号模式下光鸭刷新令牌留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下光鸭刷新令牌留空使用通用配置；仅本模块模式不回退通用配置。"
+        }
+      ],
+      "modules": [
+        {
+          "id": "channel1",
+          "title": "频道 1",
+          "functionName": "loadChannel",
+          "cacheDuration": 60,
+          "params": [
+            {
+              "name": "channelIndex",
+              "title": "频道",
+              "type": "constant",
+              "value": "1"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "channel2",
+          "title": "频道 2",
+          "functionName": "loadChannel",
+          "cacheDuration": 60,
+          "params": [
+            {
+              "name": "channelIndex",
+              "title": "频道",
+              "type": "constant",
+              "value": "2"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "channel3",
+          "title": "频道 3",
+          "functionName": "loadChannel",
+          "cacheDuration": 60,
+          "params": [
+            {
+              "name": "channelIndex",
+              "title": "频道",
+              "type": "constant",
+              "value": "3"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "channel4",
+          "title": "频道 4",
+          "functionName": "loadChannel",
+          "cacheDuration": 60,
+          "params": [
+            {
+              "name": "channelIndex",
+              "title": "频道",
+              "type": "constant",
+              "value": "4"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "channel5",
+          "title": "频道 5",
+          "functionName": "loadChannel",
+          "cacheDuration": 60,
+          "params": [
+            {
+              "name": "channelIndex",
+              "title": "频道",
+              "type": "constant",
+              "value": "5"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "channel6",
+          "title": "频道 6",
+          "functionName": "loadChannel",
+          "cacheDuration": 60,
+          "params": [
+            {
+              "name": "channelIndex",
+              "title": "频道",
+              "type": "constant",
+              "value": "6"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "channel7",
+          "title": "频道 7",
+          "functionName": "loadChannel",
+          "cacheDuration": 60,
+          "params": [
+            {
+              "name": "channelIndex",
+              "title": "频道",
+              "type": "constant",
+              "value": "7"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "channel8",
+          "title": "频道 8",
+          "functionName": "loadChannel",
+          "cacheDuration": 60,
+          "params": [
+            {
+              "name": "channelIndex",
+              "title": "频道",
+              "type": "constant",
+              "value": "8"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "channel9",
+          "title": "频道 9",
+          "functionName": "loadChannel",
+          "cacheDuration": 60,
+          "params": [
+            {
+              "name": "channelIndex",
+              "title": "频道",
+              "type": "constant",
+              "value": "9"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "channel10",
+          "title": "频道 10",
+          "functionName": "loadChannel",
+          "cacheDuration": 60,
+          "params": [
+            {
+              "name": "channelIndex",
+              "title": "频道",
+              "type": "constant",
+              "value": "10"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "refreshCatalog",
+          "title": "刷新网盘目录缓存",
+          "functionName": "clearRexCatalogCache",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "loadResource",
+          "title": "加载资源",
+          "functionName": "loadResource",
+          "type": "stream",
+          "cacheDuration": 0,
+          "params": []
+        }
+      ],
+      "search": {
+        "title": "频道搜索",
+        "functionName": "search",
+        "params": [
+          {
+            "name": "keyword",
+            "title": "关键词",
+            "type": "input"
+          },
+          {
+            "name": "page",
+            "title": "页码",
+            "type": "page"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "woniu",
+    "title": "网盘 - 蜗牛",
+    "url": "https://fwd.uou.qzz.io/widgets/Woniu_TuT.js",
+    "sha256": "43e04dcc494bae26b9c9f1831354c5e74fa5b0aa26fe93db3f0e4f7c71018e73",
+    "bytes": 620161,
+    "metadata": {
+      "iconurl": "https://file.20110827.xyz/api/public/dl/b2yCxoSa/modules/catpaw/woniu.png?inline=true&v=ca33a5380258e42e",
+      "id": "catpaw.woniu",
+      "title": "网盘 · 蜗牛",
+      "version": "2.2.12",
+      "requiredVersion": "0.0.1",
+      "description": "影视搜索与网盘播放，支持多版本、媒体标签和外挂字幕。",
+      "author": "Operit",
+      "site": "https://wn4k.com",
+      "detailCacheDuration": 1800,
+      "globalParams": [
+        {
+          "name": "credentialSource",
+          "title": "网盘账号来源",
+          "type": "enumeration",
+          "value": "shared",
+          "enumOptions": [
+            {
+              "title": "共用账号",
+              "value": "shared"
+            },
+            {
+              "title": "仅本模块",
+              "value": "local"
+            }
+          ]
+        },
+        {
+          "name": "baiduCookie",
+          "title": "百度 Cookie",
+          "type": "input",
+          "placeholders": [
+            {
+              "title": "填写百度网页登录 Cookie；共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "cookie115",
+          "title": "115 Cookie",
+          "type": "input",
+          "placeholders": [
+            {
+              "title": "填写 115 网页登录 Cookie；共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。",
+              "value": ""
+            }
+          ],
+          "description": "共用账号模式下留空使用通用配置；仅本模块模式不回退通用配置。"
+        },
+        {
+          "name": "site",
+          "title": "蜗牛站点",
+          "type": "input",
+          "value": "https://wn4k.com"
+        },
+        {
+          "name": "woniuCookie",
+          "title": "蜗牛站点 Cookie",
+          "type": "input",
+          "placeholders": [
+            {
+              "title": "已登录网站的完整 Cookie；与网盘 Cookie 分开",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "name": "username",
+          "title": "蜗牛账号",
+          "type": "input"
+        },
+        {
+          "name": "password",
+          "title": "蜗牛密码",
+          "type": "input"
+        },
+        {
+          "name": "multiSource",
+          "title": "是否启用聚合搜索",
+          "type": "enumeration",
+          "value": "enabled",
+          "enumOptions": [
+            {
+              "title": "启用",
+              "value": "enabled"
+            },
+            {
+              "title": "禁用",
+              "value": "disabled"
+            }
+          ]
+        },
+        {
+          "name": "subtitles",
+          "title": "同版本外挂字幕",
+          "type": "enumeration",
+          "value": "auto",
+          "enumOptions": [
+            {
+              "title": "自动（最多 3 条）",
+              "value": "auto"
+            },
+            {
+              "title": "关闭",
+              "value": "off"
+            }
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "id": "movies",
+          "title": "电影",
+          "functionName": "loadCategory",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "categoryId",
+              "title": "分类",
+              "type": "constant",
+              "value": "1"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "tv",
+          "title": "剧集",
+          "functionName": "loadCategory",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "categoryId",
+              "title": "分类",
+              "type": "constant",
+              "value": "2"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "anime",
+          "title": "动漫",
+          "functionName": "loadCategory",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "categoryId",
+              "title": "分类",
+              "type": "constant",
+              "value": "4"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "variety",
+          "title": "综艺",
+          "functionName": "loadCategory",
+          "cacheDuration": 600,
+          "params": [
+            {
+              "name": "categoryId",
+              "title": "分类",
+              "type": "constant",
+              "value": "3"
+            },
+            {
+              "name": "page",
+              "title": "页码",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "refreshCatalog",
+          "title": "刷新网盘目录缓存",
+          "functionName": "clearRexCatalogCache",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "p115Diagnostics",
+          "title": "115网盘诊断",
+          "functionName": "load115Diagnostics",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "diagnostics",
+          "title": "网站诊断",
+          "functionName": "loadDiagnostics",
+          "cacheDuration": 0,
+          "params": []
+        },
+        {
+          "id": "loadResource",
+          "title": "加载资源",
+          "functionName": "loadResource",
+          "type": "stream",
+          "cacheDuration": 0,
+          "params": []
+        }
+      ],
+      "search": {
+        "title": "搜索",
+        "functionName": "search",
+        "params": [
+          {
+            "name": "keyword",
+            "title": "关键词",
+            "type": "input"
+          },
+          {
+            "name": "page",
+            "title": "页码",
+            "type": "page"
+          }
+        ]
+      }
+    }
+  }
+]

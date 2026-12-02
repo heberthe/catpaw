@@ -1,0 +1,8 @@
+# Reference downloads are data only; keep inventory hashes in analysis/inventory.json.
+analysis/upstream/
+__pycache__/
+*.pyc
+# Locally supplied secrets and recovered private source.
+*.key
+*.key.txt
+decrypted/
