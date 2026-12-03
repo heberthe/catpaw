@@ -71,11 +71,11 @@
     {
       "id": "com.catpaw.muou",
       "title": "网盘 - 木偶",
-      "description": "部分候选在本机 TLS 检查失败；模块保留，按 Rex 实际网络验证。 影视搜索与网盘播放，支持多版本、媒体标签和外挂字幕。",
+      "description": "影视搜索与网盘播放，支持多版本、媒体标签和外挂字幕。",
       "requiredVersion": "0.0.1",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "author": "CatPaw（原作：VLE）",
-      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/rex/modules/catpaw.muou.js?v=1.2.1"
+      "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/rex/modules/catpaw.muou.js?v=1.2.2"
     },
     {
       "id": "com.catpaw.wogg",

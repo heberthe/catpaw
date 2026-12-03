@@ -1,10 +1,10 @@
-/*! 网盘 - 木偶 — CatPaw 1.2.1，本地业务实现。原作：VLE。 */
+/*! 网盘 - 木偶 — CatPaw 1.2.2，本地业务实现。原作：VLE。 */
 var WidgetMetadata = {
   "id": "com.catpaw.muou",
   "title": "网盘 - 木偶",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "requiredVersion": "0.0.1",
-  "description": "部分候选在本机 TLS 检查失败；模块保留，按 Rex 实际网络验证。 影视搜索与网盘播放，支持多版本、媒体标签和外挂字幕。",
+  "description": "影视搜索与网盘播放，支持多版本、媒体标签和外挂字幕。",
   "author": "CatPaw（原作：VLE）",
   "detailCacheDuration": 1800,
   "globalParams": [
@@ -307,8 +307,7 @@ var CatPawSite = {
   ],
   "monitorName": "木偶",
   "enabled": true,
-  "note": "dist 中四个候选均已保留；本机出现 TLS/协议错误，订阅仍保留模块，不擅自隐藏。",
-  "warning": "部分候选在本机 TLS 检查失败；模块保留，按 Rex 实际网络验证。"
+  "note": "dist 中四个候选均已保留；本机出现 TLS/协议错误，订阅仍保留模块，不擅自隐藏。"
 };
 
 var __cpSearchDepth=0,__cpSearchHttpTimeout=12;function __cpOrigin(value){var match=/^(https:\/\/[^\s/?#@]+)\/?$/i.exec(String(value||"").trim());return match?match[1]:""}function __cpSiteCandidates(){return(CatPawSite.urls||[]).map(__cpOrigin).filter(Boolean)}function __cpCurrentSite(params){var candidates=__cpSiteCandidates(),incoming=__cpOrigin(params&&params.site),saved=Widget.storage.get("catpaw.local.site");if(incoming&&!candidates.includes(incoming)){Widget.storage.set("catpaw.local.site",incoming);return incoming}if(params&&Object.prototype.hasOwnProperty.call(params,"site")&&!String(params.site||"").trim()&&saved&&!candidates.includes(saved)){Widget.storage.remove("catpaw.local.site");saved=null}if(saved&&(!incoming||candidates.includes(saved)))return saved;return __cpOrigin(CatPawSite.primary)||incoming||candidates[0]||""}function __cpTextBody(data){var text=typeof data==="string"?data:data&&typeof data.data==="string"?data.data:JSON.stringify(data||"");if(text.charAt(0)==='"'){try{
