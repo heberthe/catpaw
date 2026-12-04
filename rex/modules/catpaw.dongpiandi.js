@@ -3,7 +3,7 @@ var WidgetMetadata = {
   "id": "com.catpaw.dongpiandi",
   "title": "影视 - 懂片帝",
   "version": "1.4.0",
-  "requiredVersion": "0.0.7",
+  "requiredVersion": "0.0.1",
   "description": "影视搜索与免费直连播放，支持分类、分季分集与多线路。",
   "author": "CatPaw",
   "detailCacheDuration": 60,
