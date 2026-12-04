@@ -54,7 +54,7 @@
       "id": "com.catpaw.dongpiandi",
       "title": "影视 - 懂片帝",
       "description": "影视搜索与免费直连播放，支持分类、分季分集与多线路。",
-      "requiredVersion": "0.0.7",
+      "requiredVersion": "0.0.1",
       "version": "1.4.0",
       "author": "CatPaw",
       "url": "https://raw.githubusercontent.com/heberthe/catpaw/refs/heads/main/rex/modules/catpaw.dongpiandi.js"
